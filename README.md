@@ -1,5 +1,20 @@
 # Tokkio NVIDIA AI Blueprint
 
+<!-- frontend:start -->
+## Project explorer
+
+A browsable front end for this repository, built from its own README, Compose files, dependency manifests and folder layout. Clone the repository and open `frontend/index.html` in a browser to explore it.
+
+| Overview | Architecture |
+|---|---|
+| ![Overview](docs/frontend/overview.png) | ![Architecture](docs/frontend/architecture.png) |
+
+| Tech stack | Files |
+|---|---|
+| ![Tech stack](docs/frontend/stack.png) | ![Files](docs/frontend/files.png) |
+<!-- frontend:end -->
+
+
 The **Tokkio NVIDIA AI Blueprint** is a reference workflow bringing enterprise applications to life with a 3D animated digital human interface. With approachable, human-like interactions, customer service applications can provide a more engaging user experience compared to traditional customer service options.
 
 ---
