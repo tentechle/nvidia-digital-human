@@ -1,7 +1,7 @@
 # Lab report: digital-human
 
 - **Upstream:** [NVIDIA-AI-Blueprints/digital-human](https://github.com/NVIDIA-AI-Blueprints/digital-human) (Apache-2.0)
-- **Run:** 2026-10-29 (revisit)
+- **Run:** 2026-12-23 (revisit)
 - **Stack:** python
 - **Build:** passing
 
@@ -9,8 +9,8 @@
 
 | Step | Result | Time |
 |---|---|---|
-| venv tools | ok | 3.2s |
-| existing lab tests | ok | 0.2s |
+| venv tools | ok | 2.4s |
+| existing lab tests | ok | 0.7s |
 
 ## Generated tests
 
