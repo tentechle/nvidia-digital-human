@@ -9,7 +9,7 @@
 
 | Step | Result | Time |
 |---|---|---|
-| venv tools | ok | 2.4s |
+| venv tools | ok | 2.5s |
 | existing lab tests | ok | 0.7s |
 
 ## Generated tests
